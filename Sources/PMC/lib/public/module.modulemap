@@ -1,0 +1,9 @@
+module PMC {
+  header "pmc/pmTypesAndConstants.hpp"
+  header "pmc/pmCodec.hpp"
+  header "pmc/pmDecoder.hpp"
+  header "pmc/pmEncoder.hpp"
+  header "pmc/pmVersion.hpp"
+  requires cplusplus
+  export *
+}
